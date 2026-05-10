@@ -16,7 +16,13 @@ A hands-on cybersecurity lab that simulates a Security Information and Event Man
 * Build a foundation for blue team and CTF practice
 
 ---
+## Learning Goals
 
+* SIEM fundamentals
+* Log analysis
+* Threat detection
+* Blue team workflows
+---
 ## Lab Architecture
 
 ```
@@ -108,6 +114,7 @@ sudo /var/ossec/bin/manage_agents
 
 * Add agent
 * Copy generated key
+<img width="552" height="290" alt="Screenshot 2026-05-08 232826" src="https://github.com/user-attachments/assets/93114779-7a82-4234-a318-b09c672b42f9" />
 
 On Windows:
 
@@ -153,35 +160,30 @@ ping <UBUNTU_IP>
 
 ---
 
-## Expected Outcome
+## What i learned from this mini project?
 
-* Agent status: **Active**
-* Logs visible in dashboard
-* Real-time monitoring enabled
+Some of the screenshots of my Wazuh Dashboard
+<img width="1838" height="530" alt="Screenshot 2026-05-08 232422" src="https://github.com/user-attachments/assets/3caafc90-4afc-4b5e-aac3-d7c5bcfceeb6" />
+
+<img width="1838" height="866" alt="Screenshot 2026-05-08 232617" src="https://github.com/user-attachments/assets/c0773f40-5d58-4c4c-aef3-38bc3d4a0c7e" />
+
+<img width="1838" height="953" alt="Screenshot 2026-05-08 232629" src="https://github.com/user-attachments/assets/5bca231e-e774-4c0d-869e-d3c9e16e53fd" />
+
+Wazuh logs all of the activities in the Windows. In the 1st picture, you can see that there are some failed attempts to log into the account. I purposely try enter the wrong password to make sure my SIEM is working properly. And other pictures shows important informations about the agent.
 
 ---
 
 ## Future Improvements
 
-* Add more agents (Linux, macOS)
-* Integrate attack simulation tools
+* Integrate attack simulation tools or use my Kali to attack
 * Create detection rules
 * Practice incident response scenarios
 
 ---
 
-## Learning Goals
-
-* SIEM fundamentals
-* Log analysis
-* Threat detection
-* Blue team workflows
-
----
-
 ## 🏁 Status
 
-Work in progress (lab setup and debugging phase)
+Completed
 
 ---
 
